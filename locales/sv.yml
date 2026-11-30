@@ -5,3 +5,6 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "En knapp i inläggsmenyn som kopierar innehållet i ett inlägg till urklipp"
+  title: "Kopiera innehållet i det här inlägget"
